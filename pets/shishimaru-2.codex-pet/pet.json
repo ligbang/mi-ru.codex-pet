@@ -1,0 +1,7 @@
+{
+  "id": "shishimaru-2",
+  "displayName": "Shishimaru 2",
+  "description": "A Codex-compatible animated desktop pet.",
+  "spritesheetPath": "spritesheet.webp",
+  "kind": "animal"
+}

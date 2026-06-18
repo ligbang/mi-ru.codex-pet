@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local runtime state
+pet-window.json
+standalone-pet.pid
+MiruPet.log
+*.log
+
+# Build outputs
+build/
+dist/
+MiruPet.spec
+
+# Debug/export outputs
+debug-*/
+debug-*.png
+single-cat-frames/
+codex-asar-inspect/
+
+# Android/Gradle
+android-pet-app/.gradle/
+android-pet-app/**/build/
+android-pet-app/local.properties
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

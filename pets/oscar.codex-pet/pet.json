@@ -1,0 +1,7 @@
+{
+  "id": "oscar",
+  "displayName": "Oscar",
+  "description": "Oscar is a plush gray cat companion with amber eyes, rounded cheeks, a subtly pointed chin, and a quietly focused coding-buddy presence.",
+  "spritesheetPath": "spritesheet.webp",
+  "kind": "object"
+}
