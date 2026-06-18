@@ -9,8 +9,14 @@ if (-not (Test-Path -LiteralPath ".git")) {
   git init -b main
 }
 
-$remote = git remote get-url origin 2>$null
-if ($LASTEXITCODE -ne 0 -or [string]::IsNullOrWhiteSpace($remote)) {
+$remote = ""
+try {
+  $remote = git remote get-url origin 2>$null
+} catch {
+  $remote = ""
+}
+
+if ([string]::IsNullOrWhiteSpace($remote)) {
   gh repo create $repoName --public --source . --remote origin --description $description
 }
 
